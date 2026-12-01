@@ -6,6 +6,7 @@ Pulso es una plataforma que centraliza la información generada durante el desar
 
 - **Curso:** 1ASI0400 Base de Datos
 - **NRC:** 8850
+- **Periodo:** 2026-02
 - **Docente:** Walter Juan Requejo Chaname
 - **Startup:** NexoDev
 - **Producto:** Pulso
@@ -30,7 +31,7 @@ pulso-nexodev-tf1/
 ├── .gitignore
 ├── docs/
 │   └── informe/
-│       └── upc-pre-202610-1asi0400-8850-NexoDev-report-tf1.docx
+│       └── upc-pre-202602-1ASI0400-8850-NexoDev-report-tf1.docx
 ├── sql/
 │   ├── 01_pulso_create.sql
 │   ├── 02_pulso_insert.sql
@@ -75,7 +76,7 @@ Ejecutar en `mongosh` o en la pestaña `mongosh` de MongoDB Compass:
 
 ## Documentación
 
-- **Informe final:** `docs/informe/upc-pre-202610-1asi0400-8850-NexoDev-report-tf1.docx`.
+- **Informe final:** `docs/informe/upc-pre-202602-1ASI0400-8850-NexoDev-report-tf1.docx`.
 - **PDF del informe:** se agrega en `docs/informe/` antes de la entrega final.
 - **Presentación:** se agrega en `presentacion/`.
 - **Reporte de participación:** se agrega en `performance/`.
@@ -101,4 +102,4 @@ Ejecutar en `mongosh` o en la pestaña `mongosh` de MongoDB Compass:
 
 - El informe incluye el detalle de entrevistas, requisitos, modelo relacional, modelo de documentos, scripts, consultas, conclusiones y anexos.
 - Los datos de prueba son 590 registros en SQL Server y 174 documentos en MongoDB.
-- El nombre del informe y el período se ajustarán al valor oficial indicado por el docente antes de la entrega final.
+- El período del proyecto es 2026-02.
