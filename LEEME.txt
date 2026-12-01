@@ -1,0 +1,14 @@
+PULSO - NexoDev | Base de Datos 1ASI0400 - NRC 8850 | Trabajo final
+
+SQL Server (ejecutar en SSMS, en este orden):
+  sql/01_pulso_create.sql     Estructura: 21 tablas, restricciones y verificación
+  sql/02_pulso_insert.sql     Datos de prueba (590 registros)
+  sql/03_pulso_consultas.sql  Q01-Q18 (procedimientos, función, vista, triggers) e índices
+
+MongoDB (mongosh o pestaña mongosh de MongoDB Compass):
+  mongo/04_mongo_create_insert.js   Colecciones con validación, índices y 174 documentos
+  mongo/05_mongo_consultas.js       M01-M12
+
+IMPORTANTE: 01_pulso_create.sql elimina y vuelve a crear la base Pulso, porque la
+estructura cambió respecto del TB1 (correcciones del docente: Developer sin id_role,
+Issue sin id_task_state e Issue_Status_History sin estado_anterior).
