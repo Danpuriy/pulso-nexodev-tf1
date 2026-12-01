@@ -45,6 +45,7 @@ pulso-nexodev-tf1/
 ├── presentacion/
 │   └── upc-pre-202602-1ASI0400-8850-NexoDev-keynote-tf1.pptx
 ├── performance/
+│   └── upc-pre-202602-1ASI0400-8850-NexoDev-performance-tf1.docx
 └── videos/
     └── README.md
 ```
@@ -80,7 +81,7 @@ Ejecutar en `mongosh` o en la pestaña `mongosh` de MongoDB Compass:
 - **Informe final:** `docs/informe/upc-pre-202602-1ASI0400-8850-NexoDev-report-tf1.docx`.
 - **PDF del informe:** se agrega en `docs/informe/` antes de la entrega final.
 - **Presentación:** `presentacion/upc-pre-202602-1ASI0400-8850-NexoDev-keynote-tf1.pptx`. El `.pdf` se exporta antes de la entrega.
-- **Reporte de participación:** se agrega en `performance/`.
+- **Reporte de participación:** `performance/upc-pre-202602-1ASI0400-8850-NexoDev-performance-tf1.docx`. El `.pdf` se exporta antes de la entrega.
 - **Videos:** los enlaces se registran en `videos/README.md`.
 - **Diagramas:** el archivo de ERD Editor y la imagen lógica están en `erd/`. El archivo de Hackolade se agrega en `erd/` antes de la entrega final.
 
@@ -92,7 +93,8 @@ Ejecutar en `mongosh` o en la pestaña `mongosh` de MongoDB Compass:
 | Informe en `.pdf` | Pendiente de exportación |
 | Presentación `.pptx` | Incluida |
 | Presentación `.pdf` | Pendiente de exportación |
-| Reporte de participación `.docx` y `.pdf` | Pendiente |
+| Reporte de participación `.docx` | Incluido |
+| Reporte de participación `.pdf` | Pendiente de exportación |
 | Video de exposición | Pendiente de URL privada |
 | Video About-the-Team | Pendiente de URL privada |
 | Scripts SQL y MongoDB | Incluidos |
